@@ -6,4 +6,4 @@
 
 A program that draws one editorial cartoon: a golden retriever sitting proudly in exploded sofa-cushion fluff, denying everything ("I have NO idea what happened here.").
 
-Run: `python3 main.py` — writes a 1024x1024 PNG to `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`). Requires Pillow.
+Run: `node main.ts` — writes a 1024x1024 PNG to `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`). Pure Node.js (>=22) standard library, zero dependencies; the PNG is encoded from scratch.
